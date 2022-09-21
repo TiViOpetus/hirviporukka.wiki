@@ -18,6 +18,10 @@
 * Ryhmän tunniste
 * Ryhmän jäsenet
 
+## Jäsenen tiedot
+* Nimi
+* Muuta tietoa?
+
 # Tulostiedot
 * Lihanjako ryhmittäin
 * Ehdotus, mille ryhmälle ruho tai sen puolikas tai neljännes annettaisiin
