@@ -1,7 +1,7 @@
 # Tietotarveanalyysi
 
 ## Lupatiedot
-* Lupien määrä: Aikuinen uros, aikuinen naaras, vasa (l lupa = 2 vasaa)
+* Lupien määrä: Eläin, Aikuinen uros, aikuinen naaras, vasa (l lupa = 2 vasaa)
 
 ## Kaadon tiedot
 * Hirvi-id
