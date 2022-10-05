@@ -17,6 +17,7 @@
 ## Ryhmä
 * Ryhmän tunniste
 * Ryhmän jäsenet
+* Ryhmän jäsenen osuus (1/2 tai 1)
 
 ## Jäsenen tiedot
 * Nimi
