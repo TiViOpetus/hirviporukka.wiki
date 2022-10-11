@@ -70,3 +70,4 @@ ALTER TABLE public.ryhmien_osuudet
 
 ```
 
+![image](https://user-images.githubusercontent.com/24242044/195086451-332202b1-5c8e-480b-87c0-ebb3460a2361.png)
