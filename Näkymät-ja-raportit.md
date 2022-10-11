@@ -20,6 +20,10 @@ CREATE OR REPLACE VIEW public.jaetut_lihat
 ALTER TABLE public.jaetut_lihat
     OWNER TO postgres;
 ```
+
+![image](https://user-images.githubusercontent.com/24242044/195079479-df4358e4-7208-4f70-9662-cb91c8d2426c.png)
+
+
 2. jakoryhma_yhteenveto näyttää jakoryhmän tiedot:
 
 ```sql
@@ -40,6 +44,10 @@ CREATE OR REPLACE VIEW public.jakoryhma_yhteenveto
 ALTER TABLE public.jakoryhma_yhteenveto
     OWNER TO postgres;
 ```
+
+![image](https://user-images.githubusercontent.com/24242044/195079947-5824166f-d837-4134-a4d6-59954a310fb1.png)
+
+
 3. ryhmien_osuudet näyttää jako-osuudet ryhmittäin:
 
 ```sql
