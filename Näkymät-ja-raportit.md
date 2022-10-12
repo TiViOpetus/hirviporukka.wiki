@@ -123,6 +123,32 @@ ALTER TABLE public.kaatoyhteenveto
 
 
 * Kaadot eläimittäin ja ryhmittäin kpl + kg
+
+![image](https://user-images.githubusercontent.com/24242044/195320808-f7f5e453-7488-4744-a043-1d9159d7a3e8.png)
+
+```sql
+-- View: public.kaadot_ryhmittain
+
+-- DROP VIEW public.kaadot_ryhmittain;
+
+CREATE OR REPLACE VIEW public.kaadot_ryhmittain
+ AS
+ SELECT jakoryhma.ryhman_nimi,
+    kaato.elaimen_nimi,
+    kaato.sukupuoli,
+    kaato.ikaluokka,
+    count(kaato.elaimen_nimi) AS kpl,
+    sum(kaato.ruhopaino) AS kg
+   FROM jakoryhma
+     JOIN jasenyys ON jakoryhma.ryhma_id = jasenyys.ryhma_id
+     JOIN kaato ON jasenyys.jasen_id = kaato.jasen_id
+  GROUP BY jakoryhma.ryhman_nimi, kaato.elaimen_nimi, kaato.sukupuoli, kaato.ikaluokka;
+
+ALTER TABLE public.kaadot_ryhmittain
+    OWNER TO postgres;
+
+```
+
 * Kaadot eläimittäin ja ampujittain kpl + kg
 
 ## Lupiin liittyvät näkymät
