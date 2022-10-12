@@ -72,7 +72,7 @@ ALTER TABLE public.ryhmien_osuudet
 
 ![image](https://user-images.githubusercontent.com/24242044/195086451-332202b1-5c8e-480b-87c0-ebb3460a2361.png)
 
-Näkymä, joka kertoo ryhmien saaman lihan keskiarvon (kg)
+* Näkymä, joka kertoo ryhmien saaman lihan keskiarvon (kg)
 
 ## Kaatoon liittyvät näkymät
 * Kaadot eläimittäin kpl + kg (ruhopainot)
@@ -80,6 +80,6 @@ Näkymä, joka kertoo ryhmien saaman lihan keskiarvon (kg)
 * Kaadot eläimittäin ja ampujittain kpl + kg
 
 ## Lupiin liittyvät näkymät
-Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
-Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
-Lupia käyttämättä/käytetty kaikkista luvista prosentteina
+* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
+* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
+* Lupia käyttämättä/käytetty kaikkista luvista prosentteina
