@@ -83,3 +83,6 @@ ALTER TABLE public.ryhmien_osuudet
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
 * Lupia käyttämättä/käytetty kaikkista luvista prosentteina
+
+## Mietittäviä asioita
+Vierailevan metsästäjän tekemän kaadon merkitseminen: tehdääkö jäsentauluun Vierailija-jäsen, jolle kaato merkitään?
