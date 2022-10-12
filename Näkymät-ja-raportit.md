@@ -75,6 +75,10 @@ ALTER TABLE public.ryhmien_osuudet
     OWNER TO postgres;
 
 ```
+
+![image](https://user-images.githubusercontent.com/24242044/195086451-332202b1-5c8e-480b-87c0-ebb3460a2361.png)
+
+4. Näkymä, joka kertoo ryhmien saaman lihan keskiarvon (kg)
 Ryhmien keskimääräisen lihajaon suuruus saadaan seuraavasta näkymästä:
 
 ```sql
@@ -90,13 +94,34 @@ CREATE OR REPLACE VIEW public.jako_ka
 ALTER TABLE public.jako_ka
     OWNER TO postgres;
 ```
+![image](https://user-images.githubusercontent.com/24242044/195318675-07965d49-32ed-43bb-b8c4-bbd2977724d3.png)
 
-![image](https://user-images.githubusercontent.com/24242044/195086451-332202b1-5c8e-480b-87c0-ebb3460a2361.png)
-
-* Näkymä, joka kertoo ryhmien saaman lihan keskiarvon (kg)
 
 ## Kaatoon liittyvät näkymät
 * Kaadot eläimittäin kpl + kg (ruhopainot)
+
+![image](https://user-images.githubusercontent.com/24242044/195319424-83868f98-ffc1-4ba1-8d1d-205c0a9f1cb9.png)
+
+```sql
+-- View: public.kaatoyhteenveto
+
+-- DROP VIEW public.kaatoyhteenveto;
+
+CREATE OR REPLACE VIEW public.kaatoyhteenveto
+ AS
+ SELECT kaato.elaimen_nimi,
+    kaato.sukupuoli,
+    kaato.ikaluokka,
+    count(kaato.elaimen_nimi) AS kpl,
+    sum(kaato.ruhopaino) AS kg
+   FROM kaato
+  GROUP BY kaato.elaimen_nimi, kaato.sukupuoli, kaato.ikaluokka;
+
+ALTER TABLE public.kaatoyhteenveto
+    OWNER TO postgres;
+```
+
+
 * Kaadot eläimittäin ja ryhmittäin kpl + kg
 * Kaadot eläimittäin ja ampujittain kpl + kg
 
