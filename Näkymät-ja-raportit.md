@@ -26,7 +26,7 @@ Jos null-arvoja käytetään tulosjoukko näyttää tältä
 
 ![image](https://user-images.githubusercontent.com/24242044/195081651-6be1f093-7890-4753-b9c3-9e91175ffe3b.png)
 
-Jos null-arvot on on poistettu lisäämällä 0 kg rivit kaikille ryhmille tulosjoukko näyttää tältä:
+Jos null-arvot on poistettu lisäämällä 0 kg rivit kaikille ryhmille tulosjoukko näyttää tältä:
 
 ![image](https://user-images.githubusercontent.com/24242044/195317597-2a25eb79-36b4-4920-9ce4-a7b0ea72b0ff.png)
 
