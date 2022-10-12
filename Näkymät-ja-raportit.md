@@ -20,9 +20,15 @@ CREATE OR REPLACE VIEW public.jaetut_lihat
 ALTER TABLE public.jaetut_lihat
     OWNER TO postgres;
 ```
+> :warning: SQL ei käsittele null arvoa rivinä, jolloin keskiarvo lasketaan vain niistä ryhmistä, jotka ovat saaneet lihaa. Jos halutaan, että keskiarvo huomioi kaikki ryhmät, pitää tehdä 0 kg jako kaikille ryhmille vuoden alussa, jolloin null-arvoja ei esiinny missään vaiheessa. 
+
+Jos null-arvoja käytetään tulosjoukko näyttää tältä
 
 ![image](https://user-images.githubusercontent.com/24242044/195081651-6be1f093-7890-4753-b9c3-9e91175ffe3b.png)
 
+Jos null-arvot on on poistettu lisäämällä 0 kg rivit kaikille ryhmille tulosjoukko näyttää tältä:
+
+![image](https://user-images.githubusercontent.com/24242044/195317597-2a25eb79-36b4-4920-9ce4-a7b0ea72b0ff.png)
 
 
 2. jakoryhma_yhteenveto näyttää jakoryhmän tiedot:
@@ -68,6 +74,21 @@ CREATE OR REPLACE VIEW public.ryhmien_osuudet
 ALTER TABLE public.ryhmien_osuudet
     OWNER TO postgres;
 
+```
+Ryhmien keskimääräisen lihajaon suuruus saadaan seuraavasta näkymästä:
+
+```sql
+-- View: public.jako_ka
+
+-- DROP VIEW public.jako_ka;
+
+CREATE OR REPLACE VIEW public.jako_ka
+ AS
+ SELECT avg(jaetut_lihat.kg) AS liha_ka
+   FROM jaetut_lihat;
+
+ALTER TABLE public.jako_ka
+    OWNER TO postgres;
 ```
 
 ![image](https://user-images.githubusercontent.com/24242044/195086451-332202b1-5c8e-480b-87c0-ebb3460a2361.png)
