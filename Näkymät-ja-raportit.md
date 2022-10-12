@@ -151,6 +151,31 @@ ALTER TABLE public.kaadot_ryhmittain
 
 * Kaadot eläimittäin ja ampujittain kpl + kg
 
+![image](https://user-images.githubusercontent.com/24242044/195327609-f2595887-34a7-4b02-9bc2-236efde74de5.png)
+
+```sql
+-- View: public.kaadot_ampujittain
+
+-- DROP VIEW public.kaadot_ampujittain;
+
+CREATE OR REPLACE VIEW public.kaadot_ampujittain
+ AS
+ SELECT (jasen.etunimi::text || ' '::text) || jasen.sukunimi::text AS ampuja,
+    kaato.elaimen_nimi AS "eläin",
+    kaato.sukupuoli,
+    kaato.ikaluokka,
+    count(kaato.elaimen_nimi) AS kpl,
+    sum(kaato.ruhopaino) AS kg
+   FROM kaato
+     JOIN jasen ON kaato.jasen_id = jasen.jasen_id
+  GROUP BY ((jasen.etunimi::text || ' '::text) || jasen.sukunimi::text), kaato.elaimen_nimi, kaato.sukupuoli, kaato.ikaluokka
+  ORDER BY ((jasen.etunimi::text || ' '::text) || jasen.sukunimi::text);
+
+ALTER TABLE public.kaadot_ampujittain
+    OWNER TO postgres;
+
+```
+> :bulb: GROUP BY ja ORDER BY -lauseissa voi käyttää myös aliasnimiä, esim. GROUP BY ampuja toimii yhtä hyvin.
 ## Lupiin liittyvät näkymät
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
