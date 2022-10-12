@@ -100,6 +100,8 @@ CREATE OR REPLACE VIEW public.jako_ka
 ALTER TABLE public.jako_ka
     OWNER TO postgres;
 ```
+> :warning: Jos jaetut lihat näkymässä on ryhmiä, joiden kg-kentässä on `null`-arvo, niitä ei huomioida keskiarvon laskennassa. Jos kg-sarakkeessa on arvona 0, ne huomioidaan keskiarvon laskennassa. Tästä syystä lopulliseen sovellukseen kannattaa lisätä kaikille ryhmille pohja-osa 0 kg.
+
 ## Kaatoon liittyvät näkymät
 * Kaadot eläimittäin kpl + kg (ruhopainot)
 
