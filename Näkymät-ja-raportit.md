@@ -175,7 +175,8 @@ ALTER TABLE public.kaadot_ampujittain
     OWNER TO postgres;
 
 ```
-> :bulb: GROUP BY ja ORDER BY -lauseissa voi käyttää myös aliasnimiä, esim. GROUP BY ampuja toimii yhtä hyvin.
+> :bulb: GROUP BY ja ORDER BY -lauseissa voi käyttää myös aliasnimiä, esim. GROUP BY ampuja toimii yhtä hyvin. Tietotyyppimuunnoksia ei välttämättä tarvita, koska yhdistettävien kenttien tietotyypit ovat samat.
+
 ## Lupiin liittyvät näkymät
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
 * Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
