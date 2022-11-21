@@ -4,13 +4,13 @@ Lihojen jakoon liittyvä laskenta on toteutettu näkymien avulla. Sovelluksessa 
 ## 1. jaetut_lihat näyttää ryhmittäin ryhmän saamien lihamäärien yhteissumman
 
 
-> :warning: SQL ei käsittele null arvoa rivinä, jolloin keskiarvo lasketaan vain niistä ryhmistä, jotka ovat saaneet lihaa. Jos halutaan, että keskiarvo huomioi kaikki ryhmät, pitää tehdä 0 kg jako kaikille ryhmille vuoden alussa, jolloin null-arvoja ei esiinny missään vaiheessa. 
+> :warning: SQL ei käsittele `null`-arvoa rivinä, jolloin keskiarvo lasketaan vain niistä ryhmistä, jotka ovat saaneet lihaa. Jos halutaan, että keskiarvo huomioi kaikki ryhmät, pitää tehdä 0 kg jako kaikille ryhmille vuoden alussa, jolloin `null`-arvoja ei esiinny missään vaiheessa. 
 
-Jos null-arvoja käytetään tulosjoukko näyttää tältä
+Jos `null`-arvoja käytetään tulosjoukko näyttää tältä:
 
 ![image](https://user-images.githubusercontent.com/24242044/195081651-6be1f093-7890-4753-b9c3-9e91175ffe3b.png)
 
-Jos null-arvot on poistettu lisäämällä 0 kg rivit kaikille ryhmille tulosjoukko näyttää tältä:
+Jos null-arvot on poistettu lisäämällä 0 kg -rivit kaikille ryhmille, tulosjoukko näyttää tältä:
 
 ![image](https://user-images.githubusercontent.com/24242044/195317597-2a25eb79-36b4-4920-9ce4-a7b0ea72b0ff.png)
 
@@ -100,7 +100,7 @@ CREATE OR REPLACE VIEW public.jako_ka
 ALTER TABLE public.jako_ka
     OWNER TO postgres;
 ```
-> :warning: Jos jaetut lihat näkymässä on ryhmiä, joiden kg-kentässä on `null`-arvo, niitä ei huomioida keskiarvon laskennassa. Jos kg-sarakkeessa on arvona 0, ne huomioidaan keskiarvon laskennassa. Tästä syystä lopulliseen sovellukseen kannattaa lisätä kaikille ryhmille pohja-osa 0 kg.
+> :warning: Jos jaetut lihat näkymässä on ryhmiä, joiden kg-kentässä on `null`-arvo, niitä ei huomioida keskiarvon laskennassa. Jos kg-sarakkeessa on arvona 0, ne huomioidaan keskiarvon laskennassa. Tästä syystä lopulliseen sovellukseen kannattaa lisätä kaikille ryhmille pohjaosa 0 kg.
 
 ## Kaatoon liittyvät näkymät
 * Kaadot eläimittäin kpl + kg (ruhopainot)
@@ -180,12 +180,12 @@ ALTER TABLE public.kaadot_ampujittain
     OWNER TO postgres;
 
 ```
-> :bulb: GROUP BY ja ORDER BY -lauseissa voi käyttää myös aliasnimiä, esim. GROUP BY ampuja toimii yhtä hyvin. Tietotyyppimuunnoksia ei välttämättä tarvita, koska yhdistettävien kenttien tietotyypit ovat samat.
+> :bulb: GROUP BY ja ORDER BY -lauseissa voi käyttää myös aliasnimiä, esim. `GROUP BY ampuja` toimii yhtä hyvin. Tietotyyppimuunnoksia ei välttämättä tarvita, koska yhdistettävien kenttien tietotyypit ovat samat.
 
 ## Lupiin liittyvät näkymät
-* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain kpl
-* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain prosenttia 
-* Lupia käyttämättä/käytetty kaikkista luvista prosentteina
+* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain (kpl).
+* Lupia käyttämättä eläimittäin, ikäryhmittäin ja sukupuolittain (prosenttia).
+* Lupia käyttämättä/käytetty kaikista luvista (prosentteina).
 
 ## Mietittäviä asioita
 Vierailevan metsästäjän tekemän kaadon merkitseminen: tehdääkö jäsentauluun Vierailija-jäsen, jolle kaato merkitään?
