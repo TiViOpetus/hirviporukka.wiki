@@ -24,5 +24,5 @@ https://github.com/TiViOpetus/hirviporukka/blob/main/docs/Pictures/logo.png
 
 ![Jannen ehdotus](https://github.com/TiViOpetus/hirviporukka/blob/main/docs/Pictures/lihaRepo.png)
 
-Voittajat: Nimi on Jahtirekisteri ja logoksi valittiin Perin ehdotus (ensimmäinen kuva)
+Voittajat: Nimeksi tuli Oliverin ehdotus Jahtirekisteri ja logoksi valittiin Petrin ehdotus (ensimmäinen kuva)
 
