@@ -15,3 +15,9 @@ prepareData.py | Tietokannan tietojen muuttaminen Qt-elementtien käyttämään 
 figures.py | Sankey-kaavion luominen tietokannasta saatujen tietojen perusteella
 dialogs.py | Sovelluksen tarvitsemat dialogit
 
+# Käyttöliittymän kuvaustiedostot
+| Moduuli | Käyttö |
+|---|---|
+MultiPageMainWindow.ui | Pääikkunan käyttöliittymä
+saveDBSettings.ui | Tietokanta-asetusten muuttamiseen tarkoitettu dialogi-ikkuna
+
