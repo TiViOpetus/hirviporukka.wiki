@@ -3,6 +3,7 @@ Sovellus tarvitsee seuraavat kirjastot:
 | Kirjasto | Käyttö |
 |---|---|
 PyQt5 | Qt-käyttöliittymien pääkirjasto
+PyQtWebEngine | Html-sisällön näyttäminen
 psycopg2 | Tietokantaoperaatioiden suoritus
 plotly | Kaavioiden luominen käyttöliittymää tai web-sivuja varten
 
