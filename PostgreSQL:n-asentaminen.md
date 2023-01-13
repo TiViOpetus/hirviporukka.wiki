@@ -26,7 +26,7 @@ pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\14\pgAdmin 4
 Stack Builder Installation Directory: C:\Program Files\PostgreSQL\14
 Installation Log: C:\Users\MikaV\AppData\Local\Temp\install-postgresql.log
 ```
-## Stack Builder asetukset
+## Stack Builderin asetukset
 Stack Builderin avulla asennetaan seuraavat komponentit
 * EDB Language Pack v. 2.0
 * Npsql v. 3.2.6
